@@ -19,6 +19,7 @@
 - Add Taylor::Config::Finder to resolve path issues
 - Fix OSXCross docker setup
 - Add an `Info.plist` file into the OSX applications
+- `Taylor::Config.game_dir` now returns the correct directory when released
 
 ## v0.4.3
 
