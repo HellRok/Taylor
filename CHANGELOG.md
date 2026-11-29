@@ -20,6 +20,7 @@
 - Fix OSXCross docker setup
 - Add an `Info.plist` file into the OSX applications
 - `Taylor::Config.game_dir` now returns the correct directory when released
+- Web exports no longer have an invisible div blocking mouse events
 
 ## v0.4.3
 

@@ -62,6 +62,7 @@
         background-position: 0 0;
         animation: slide 4s infinite linear;
         transition: opacity 0.2s ease-in-out;
+        pointer-events: none;
       }
       @keyframes slide {
         from {
@@ -95,14 +96,17 @@
         })(),
         totalDependencies: 0,
         monitorRunDependencies: function(count) {
-          const div = document.getElementById('loading_info');
+          const canvas = document.getElementById('canvas');
+          const loadingInfo = document.getElementById('loading_info');
+          const loadingBackground = document.getElementById('loading_background');
+
           this.totalDependencies = Math.max(this.totalDependencies, count);
           if (count) {
-            div.innerText = 'Preparing... (' + (this.totalDependencies - count) + '/' + this.totalDependencies + ')';
+            loadingInfo.innerText = 'Preparing... (' + (this.totalDependencies - count) + '/' + this.totalDependencies + ')';
           } else {
-            div.style = 'display: none;';
-            document.getElementById('canvas').style = '';
-            document.getElementById('loading_background').style = 'opacity: 0;';
+            loadingInfo.style = 'display: none;';
+            canvas.style = '';
+            loadingBackground.style = 'opacity: 0;'
           }
         }
       };
