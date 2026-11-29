@@ -40,7 +40,9 @@ module Taylor
     #
     # @return [String]
     def game_dir
-      if @config
+      if Taylor.released?
+        File.dirname(File.absolute_path(ARGV.first))
+      elsif @config
         File.dirname(File.absolute_path(@file))
       else
         File.absolute_path(entrypoint)
