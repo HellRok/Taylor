@@ -11,7 +11,7 @@
   4.1. Implement the change
   4.2. Write tests
   4.3. Update the documentation
-  4.4. Add a changelog entry
+  4.4. Add a single line changelog entry as `CHANGELOG/<ISSUE>-<DESCRIPTION>.md`
   4.5. Run `dx/exec bundle exec rake ci` to make sure everything is working
   4.6. Commit your changes
   4.7. Push your branch to your fork

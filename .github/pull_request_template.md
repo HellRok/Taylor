@@ -9,5 +9,5 @@ Issue: #<ISSUE_NUMBER>
 - [ ] Added tests
 - [ ] Added documentation
 - [ ] Updated `migrations/0_4_to_0_5.md` (if it's a breaking change)
-- [ ] Added an entry to `changelog.md`
+- [ ] Added a single line changelog entry as `CHANGELOG/<ISSUE>-<DESCRIPTION>.md`
 - [ ] Ran `dx/exec bundle exec rake ci` successfully
