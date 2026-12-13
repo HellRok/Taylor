@@ -1,0 +1,22 @@
+#!/usr/bin/env ruby
+
+SHOW_RELEASED = ARGV.include? "--released"
+VERSION = File.read('include/version.hpp').split('"')[1]
+
+puts "# Taylor"
+puts
+puts "## #{VERSION}"
+puts
+
+Dir.glob("CHANGELOG/*.md").sort.each do |file|
+  content = File.read(file)
+  unless content.lines.count == 1
+    puts "Changelog entries must be one line"
+    exit 1
+  end
+  puts "- #{content}"
+end
+
+if SHOW_RELEASED
+  puts File.read("CHANGELOG.md").lines[1..]
+end

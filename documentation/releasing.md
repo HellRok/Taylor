@@ -7,7 +7,7 @@ Create a pull request and use the following template:
 
 - **Checks**
   - [ ] Create this pull request
-  - [ ] Update the changelog heading
+  - [ ] Compile changelog entries into CHANGELOG.md
   - [ ] Update `include/version.hpp`
   - [ ] Export `taylor` and attach the builds
   - [ ] Run `taylor new` on:
@@ -43,6 +43,5 @@ Create a pull request and use the following template:
   - [ ] Publish the blog post
   - [ ] Add a link to the migration document to the website
 - **Post Release**
-  - [ ] Add an `Unreleased` section to `CHANGELOG.md`
   - [ ] Update `include/version.hpp`
 ```

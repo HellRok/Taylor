@@ -18,6 +18,7 @@ begin
   end
 
   flow "Documentation" do
+    job "Changelog", "bin/changelog"
     job "Test", "bin/test-documentation"
   end
 
